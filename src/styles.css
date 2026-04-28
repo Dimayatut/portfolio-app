@@ -1,0 +1,211 @@
+:root {
+  color: #e5e7eb;
+  background: #020617;
+  font-family: Inter, Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(56, 189, 248, 0.22), transparent 32rem),
+    radial-gradient(circle at 90% 20%, rgba(168, 85, 247, 0.16), transparent 30rem),
+    #020617;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.page {
+  width: min(1120px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.hero,
+.panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 32px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 28px;
+  background: rgba(15, 23, 42, 0.82);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.34);
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #38bdf8;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 16px;
+  font-size: clamp(42px, 8vw, 86px);
+  line-height: 0.92;
+}
+
+h2 {
+  margin-bottom: 14px;
+}
+
+.heroText {
+  max-width: 700px;
+  margin-bottom: 0;
+  color: #b6c2d2;
+  font-size: 20px;
+  line-height: 1.7;
+}
+
+.downloadButton,
+.primaryButton,
+.secondaryButton,
+.chip {
+  min-height: 44px;
+  border: 0;
+  border-radius: 999px;
+  padding: 12px 18px;
+  font-weight: 800;
+}
+
+.downloadButton,
+.primaryButton {
+  color: #03111f;
+  background: #38bdf8;
+}
+
+.downloadButton:hover,
+.primaryButton:hover {
+  background: #7dd3fc;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 28px 0;
+}
+
+.chip,
+.secondaryButton {
+  color: #e5e7eb;
+  border: 1px solid rgba(148, 163, 184, 0.26);
+  background: rgba(15, 23, 42, 0.8);
+}
+
+.chip.active {
+  color: #03111f;
+  background: #e5e7eb;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.projectCard {
+  display: flex;
+  flex-direction: column;
+  min-height: 250px;
+  padding: 22px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 24px;
+  background: rgba(15, 23, 42, 0.72);
+}
+
+.badge {
+  width: fit-content;
+  margin-bottom: 18px;
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #7dd3fc;
+  background: rgba(56, 189, 248, 0.12);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.projectCard p {
+  color: #b6c2d2;
+  line-height: 1.6;
+}
+
+.cardLinks {
+  display: flex;
+  gap: 12px;
+  margin-top: auto;
+}
+
+.cardLinks a {
+  color: #38bdf8;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.panel {
+  align-items: flex-start;
+  flex-direction: column;
+  margin-top: 28px;
+}
+
+.form {
+  display: grid;
+  width: 100%;
+  gap: 12px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  border: 1px solid rgba(148, 163, 184, 0.26);
+  border-radius: 16px;
+  padding: 13px 14px;
+  color: #e5e7eb;
+  background: rgba(2, 6, 23, 0.68);
+}
+
+textarea {
+  resize: vertical;
+}
+
+.formActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+@media (max-width: 840px) {
+  .hero {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
